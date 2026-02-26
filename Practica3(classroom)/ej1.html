@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sumatoria</title>
+</head>
+<body>
+
+    <h1>Sumatoria de 1 hasta n</h1>
+
+    <!-- Entrada de datos del usuario -->
+    <label for="numero">Hasta qué número quieres sumar?</label>
+    <input type="number" id="numero">
+
+    <!-- Botón que ejecuta el cálculo -->
+    <button onclick="calcularSumatoria()">Calcular</button>
+
+    <!-- Aquí se mostrará el resultado -->
+    <div id="resultado"></div>
+
+    <script>
+        // Calcula la sumatoria desde 1 hasta el número ingresado
+        function calcularSumatoria(){
+
+            const numero = document.getElementById('numero').value;
+            let sumatoria = 0;
+
+            // Ciclo que acumula la suma de los números
+            for (let i = 1; i <= numero; i++){
+                sumatoria += i;
+            }
+
+            // Mostrar resultado en la página
+            document.getElementById('resultado').innerText = sumatoria;
+        }
+    </script>
+
+</body>
+</html>
